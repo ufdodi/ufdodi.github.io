@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>春潮_春潮视频官网_原创影像社区与内容生态</title>
+<meta name="description" content="春潮官方网站，专注原创影像与城市生活记录的视频品牌平台，汇聚创作者、精品内容与企业动态，持续运营高品质内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23163a3c'/%3E%3Cpath d='M10 44c8-10 14-4 22-12s14-2 22-10' stroke='%23e7743f' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='20' r='5' fill='%23f2b45a'/%3E%3C/svg%3E">
+<style>
+:root{
+--ink:#182a2b;--deep:#163a3c;--teal:#2c6e6b;--sand:#f4efe6;--paper:#fbf8f2;
+--clay:#e7743f;--amber:#f2b45a;--muted:#63756f;--line:#e2dccf;--white:#ffffff;
+--shadow:0 10px 30px rgba(22,58,60,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.2px}
+.h2-sec{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--deep)}
+.eyebrow{font-size:.78rem;letter-spacing:.24em;font-weight:800;color:var(--clay);text-transform:uppercase}
+.sec-lead{color:var(--muted);max-width:66ch;margin-top:.6rem}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* ---------- 吸顶 ---------- */
+.sticky-zone{position:sticky;top:0;z-index:80}
+.announce{background:var(--deep);color:#e9f1ee;font-size:.86rem}
+.announce .wrap{display:flex;align-items:center;gap:.7rem;padding:.5rem 0;flex-wrap:wrap}
+.announce b{background:var(--clay);color:#fff;border-radius:4px;padding:.1rem .45rem;font-size:.72rem;letter-spacing:.08em}
+.announce p{flex:1;min-width:220px}
+.announce a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap;color:var(--amber);font-weight:700}
+header.site{background:rgba(251,248,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.22rem;color:var(--deep)}
+.brand svg{width:36px;height:36px;flex:none}
+.brand small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--muted);font-weight:700}
+.nav-links{display:flex;gap:1.25rem;margin-left:auto;font-size:.94rem;font-weight:600;color:#2d4243}
+.nav-links a{padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover{color:var(--clay);border-color:var(--clay)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.searchbox{display:flex;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.32rem .7rem;gap:.4rem}
+.searchbox input{border:none;outline:none;background:none;width:150px;font-size:.86rem;color:var(--ink)}
+.searchbox button{color:var(--teal);font-weight:800;font-size:.82rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:999px;padding:.62rem 1.15rem;font-weight:800;font-size:.9rem;transition:.2s;border:1px solid transparent}
+.btn-primary{background:var(--clay);color:#fff}
+.btn-primary:hover{background:#d6602d;transform:translateY(-1px)}
+.btn-ghost{border-color:var(--teal);color:var(--teal)}
+.btn-ghost:hover{background:var(--teal);color:#fff}
+.btn-dark{background:var(--deep);color:#fff}
+.btn-dark:hover{background:#0f2b2c}
+.burger{display:none;font-size:1.5rem;color:var(--deep);padding:.2rem .4rem}
+.search-feedback{font-size:.8rem;color:var(--clay);font-weight:700;min-height:1.2em;padding:0 .2rem}
+/* ---------- HERO ---------- */
+.hero{background:linear-gradient(160deg,#eef3ee 0%,var(--sand) 60%,#f7e9db 100%);padding:3.2rem 0 3.6rem;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(231,116,63,.16),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.3rem,5.2vw,3.7rem);color:var(--deep);letter-spacing:.02em}
+.hero h1 span{color:var(--clay)}
+.hero-tag{display:inline-flex;align-items:center;gap:.45rem;background:rgba(44,110,107,.1);color:var(--teal);font-weight:800;font-size:.8rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.06em}
+.hero-lead{color:#33484a;margin-top:1rem;font-size:1.02rem}
+.hero-intro{margin-top:1.1rem;color:#3c5354;font-size:.94rem;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:1.9rem}
+.stat{background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.32rem;color:var(--deep);letter-spacing:.02em}
+.stat span{font-size:.76rem;color:var(--muted);font-weight:600}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-badge{position:absolute;left:-14px;bottom:22px;background:var(--white);border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;font-size:.8rem;font-weight:800;color:var(--deep)}
+.hero-badge em{font-style:normal;color:var(--clay)}
+/* ---------- 通用 section ---------- */
+section{padding:3.4rem 0;scroll-margin-top:120px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.sec-head .txt{max-width:62ch}
+/* 焦点 */
+.focus-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:1.6rem}
+.focus-main{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:var(--deep)}
+.focus-main img{width:100%;aspect-ratio:16/10;object-fit:cover;opacity:.94}
+.focus-main .cap{padding:1.2rem 1.3rem;background:var(--white)}
+.focus-main .cap h3{font-size:1.22rem;margin:.35rem 0}
+.focus-main .cap p{font-size:.9rem;color:var(--muted)}
+.badge{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.08em;background:rgba(231,116,63,.12);color:var(--clay);padding:.2rem .55rem;border-radius:5px}
+.focus-list{display:flex;flex-direction:column;gap:.9rem}
+.focus-item{display:grid;grid-template-columns:96px 1fr;gap:.9rem;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:.7rem;transition:.2s}
+.focus-item:hover{transform:translateX(4px);border-color:var(--teal);box-shadow:var(--shadow)}
+.focus-item img{width:96px;height:70px;object-fit:cover;border-radius:9px}
+.focus-item h3{font-size:.98rem;margin-bottom:.2rem}
+.focus-item p{font-size:.8rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 视频列表 */
+.video-rows{display:flex;flex-direction:column;gap:1rem}
+.vrow{display:grid;grid-template-columns:220px 1fr;gap:1.2rem;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:1rem;transition:.2s}
+.vrow:hover{border-color:var(--teal);box-shadow:var(--shadow)}
+.vrow .thumb{position:relative;border-radius:11px;overflow:hidden}
+.vrow .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.play-ic{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:1.1rem;background:rgba(15,43,44,.22)}
+.vrow h3{font-size:1.05rem;margin-bottom:.35rem}
+.vrow .desc{font-size:.86rem;color:var(--muted);margin-bottom:.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.5rem}
+.tag{font-size:.72rem;font-weight:700;background:var(--sand);color:var(--teal);padding:.14rem .5rem;border-radius:999px}
+.meta{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.78rem;color:var(--muted);align-items:center}
+.meta b{color:var(--deep)}
+.actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem}
+.act{font-size:.78rem;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:.22rem .62rem;color:#3b5254;transition:.2s}
+.act:hover{border-color:var(--clay);color:var(--clay)}
+.act.on{background:rgba(231,116,63,.12);border-color:var(--clay);color:var(--clay)}
+/* 专题 */
+.topic-main{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:stretch}
+.topic-card{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.topic-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.topic-card .body{padding:1.1rem 1.2rem 1.3rem}
+.topic-card h3{font-size:1.2rem;margin:.3rem 0 .5rem}
+.topic-card p{font-size:.88rem;color:var(--muted)}
+.status{display:inline-flex;gap:.35rem;align-items:center;font-size:.74rem;font-weight:800;color:var(--teal)}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--teal);display:inline-block}
+.topic-side{display:flex;flex-direction:column;gap:.8rem}
+.topic-mini{background:var(--sand);border-radius:14px;padding:.9rem 1rem;border:1px solid var(--line)}
+.topic-mini h3{font-size:.98rem;margin-bottom:.35rem}
+.topic-mini ul{font-size:.83rem;color:#41585a}
+.topic-mini li{padding:.22rem 0 0 1rem;position:relative}
+.topic-mini li::before{content:"";position:absolute;left:0;top:.66rem;width:5px;height:5px;border-radius:50%;background:var(--clay)}
+/* 作者矩阵 双列 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.author-card{display:grid;grid-template-columns:64px 1fr;gap:.9rem;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:1rem;transition:.2s;cursor:pointer}
+.author-card:hover{border-color:var(--teal);transform:translateY(-3px);box-shadow:var(--shadow)}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:1.3rem;color:#fff;flex:none}
+.author-card h3{font-size:1rem}
+.author-card .field{font-size:.76rem;color:var(--clay);font-weight:800;margin:.1rem 0 .3rem}
+.author-card p{font-size:.82rem;color:var(--muted)}
+.author-card .nums{font-size:.75rem;color:var(--muted);margin-top:.35rem}
+.author-card .nums b{color:var(--deep)}
+/* 评价 双列 */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.review{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:1rem 1.1rem}
+.review p{font-size:.88rem;color:#33484a}
+.review .who{display:flex;align-items:center;gap:.5rem;margin-top:.7rem;font-size:.78rem;color:var(--muted);font-weight:700}
+.dot{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:.7rem;font-weight:900}
+/* 数据行 */
+.data-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.4rem}
+.data-box{background:var(--deep);color:#eaf2ef;border-radius:16px;padding:1.1rem 1.2rem}
+.data-box b{display:block;font-size:1.6rem;color:var(--amber)}
+.data-box span{font-size:.8rem;opacity:.85}
+/* 企业动态 时间线 */
+.logs{display:flex;flex-direction:column;gap:.8rem}
+.log{display:grid;grid-template-columns:112px 1fr;gap:1rem;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem}
+.log time{font-size:.78rem;font-weight:800;color:var(--teal)}
+.log h3{font-size:.95rem;margin-bottom:.15rem}
+.log p{font-size:.82rem;color:var(--muted)}
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+details{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem}
+details summary{font-weight:800;font-size:.92rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:.6rem}
+details summary::after{content:"+";color:var(--clay);font-weight:900}
+details[open] summary::after{content:"–"}
+details p{font-size:.84rem;color:var(--muted);margin-top:.5rem}
+/* 投稿 */
+.cta-band{background:linear-gradient(120deg,var(--deep),#215251);color:#eef5f2;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center}
+.cta-band h2{font-size:clamp(1.4rem,2.4vw,1.9rem);color:#fff}
+.cta-band p{font-size:.9rem;opacity:.9;margin-top:.6rem}
+.cta-band .btnrow{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+/* 页脚 */
+footer{background:#10292a;color:#c9d9d4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;letter-spacing:.05em}
+footer li{font-size:.82rem;opacity:.82;padding:.18rem 0}
+footer .fbrand{font-size:1.1rem;font-weight:900;color:#fff;display:flex;align-items:center;gap:.5rem}
+footer .fbrand svg{width:32px;height:32px}
+footer p.small{font-size:.8rem;opacity:.7;margin-top:.6rem;max-width:34ch}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.76rem;opacity:.66;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* toast & back */
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--deep);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.84rem;font-weight:700;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:50%;background:var(--clay);color:#fff;font-size:1.1rem;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90}
+#toTop.show{opacity:1;pointer-events:auto}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,30,31,.55);display:none;place-items:center;padding:1rem;z-index:150}
+.modal.open{display:grid}
+.modal-card{background:var(--paper);border-radius:18px;max-width:460px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal-card h3{font-size:1.15rem;margin-bottom:.5rem;color:var(--deep)}
+.modal-card p{font-size:.88rem;color:var(--muted);margin-bottom:.9rem}
+.modal-card textarea,.modal-card input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;font-family:inherit;font-size:.88rem;outline:none;background:#fff;margin-bottom:.7rem}
+.modal-card textarea{min-height:96px;resize:vertical}
+.modal-close{float:right;font-size:1.2rem;color:var(--muted);font-weight:900}
+@media(max-width:960px){
+.nav-links{display:none;position:absolute;left:4vw;right:4vw;top:100%;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:1rem;flex-direction:column;box-shadow:var(--shadow);margin:0}
+.nav-links.open{display:flex}
+.burger{display:block;margin-left:auto}
+.searchbox input{width:110px}
+.hero-grid,.focus-grid,.topic-main,.cta-band,.foot-grid{grid-template-columns:1fr}
+.author-grid,.review-grid,.faq,.data-strip,.stats{grid-template-columns:1fr}
+.hero-badge{left:12px}
+.cta-band .btnrow{justify-content:flex-start}
+.vrow{grid-template-columns:1fr}
+.vrow .thumb img{aspect-ratio:16/9}
+section{padding:2.4rem 0}
+.log{grid-template-columns:1fr;gap:.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-zone">
+  <div class="announce">
+    <div class="wrap">
+      <b>公告</b>
+      <p>「春潮·城市一分钟」第二季开放投稿，12 月新增 4 场线下放映与创作者见面会，报名通道同步开启。</p>
+      <a href="#topics">查看专题详情 →</a>
+    </div>
+  </div>
+  <header class="site" id="top">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="春潮官方网站首页">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#163a3c"/><path d="M10 44c8-10 14-4 22-12s14-2 22-10" stroke="#e7743f" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="44" cy="20" r="5" fill="#f2b45a"/></svg>
+        <span>春潮<small>CHUNCHAO VIDEO</small></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#videos">精品内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑评价</a>
+        <a href="#story">品牌故事</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="nav-tools">
+        <form class="searchbox" id="searchForm" role="search">
+          <input id="searchInput" type="search" placeholder="搜索春潮内容 / 创作者" aria-label="搜索春潮内容">
+          <button type="submit">搜索</button>
+        </form>
+        <button class="btn btn-primary" id="submitBtn" type="button">我要投稿</button>
+        <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="wrap search-feedback" id="searchFeedback" aria-live="polite"></div>
+  </header>
+</div>
+
+<main>
+  <!-- 首屏 -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">春潮官方网站 · 原创影像品牌</span>
+        <h1>春潮<span>：让真实的生活被看见</span></h1>
+        <p class="hero-lead">春潮是一家深耕城市生活与人文记录的视频品牌企业，以原创高清内容为核心，为创作者与观众搭建值得信赖的内容生态平台。</p>
+        <p class="hero-intro">作为国内领先的生活影像品牌，春潮自 2016 年起持续运营原创短片、纪录影像与创作者社区，坚持品质与匠心，让每一段普通日常都有被认真拍摄的机会。官网汇集精品内容、专题企划、创作者档案与企业动态，共建温暖、多元、包容的影像社区。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#videos">观看精品内容</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <button class="btn btn-dark" type="button" data-open="submit">上传我的作品</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>3,200+</b><span>原创短片作品</span></div>
+          <div class="stat"><b>186 万</b><span>社区用户总数</span></div>
+          <div class="stat"><b>42 城</b><span>线下放映覆盖</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f7d9b8'/%3E%3Cstop offset='1' stop-color='%23e8a06a'/%3E%3C/linearGradient%3E%3ClinearGradient id='r' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%232c6e6b'/%3E%3Cstop offset='1' stop-color='%23163a3c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23s)'/%3E%3Ccircle cx='610' cy='130' r='72' fill='%23f2b45a' opacity='.9'/%3E%3Cpath d='M0 340 Q160 280 300 330 T600 320 T800 350 V550 H0 Z' fill='%232c6e6b' opacity='.85'/%3E%3Cpath d='M0 410 Q180 360 340 405 T660 395 T800 420 V550 H0 Z' fill='%23163a3c'/%3E%3Cg fill='%23fbf8f2' opacity='.9'%3E%3Crect x='120' y='250' width='20' height='90' rx='6'/%3E%3Crect x='156' y='220' width='20' height='120' rx='6'/%3E%3Crect x='192' y='285' width='20' height='55' rx='6'/%3E%3C/g%3E%3Cg stroke='%23fbf8f2' stroke-width='4' fill='none' opacity='.55'%3E%3Cpath d='M430 300 q40 -30 80 0 t80 0'/%3E%3Cpath d='M430 330 q40 -30 80 0 t80 0'/%3E%3C/g%3E%3Crect x='520' y='210' width='150' height='96' rx='10' fill='url(%23r)'/%3E%3Cpath d='M575 238 l44 20 -44 20 z' fill='%23f2b45a'/%3E%3C/svg%3E" alt="春潮品牌主视觉：黄昏波浪与城市轮廓中的记录光影" width="800" height="550">
+        <div class="hero-badge"><em>▶</em> 本周首映 · 《河岸的春天》第 3 集</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S3 视频内容 -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="txt">
+          <div class="eyebrow">Curated Videos</div>
+          <h2 class="h2-sec">春潮精品内容：从城市河岸到深夜厨房</h2>
+          <p class="sec-lead">每一期内容都由春潮编辑部与签约创作者共同打磨，高清、原创、专业，是这个社区最基础的品质承诺。</p>
+        </div>
+        <button class="btn btn-ghost" type="button" data-open="submit">提交作品</button>
+      </div>
+
+      <div class="focus-grid" style="margin-bottom:2rem">
+        <article class="focus-main">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Crect width='800' height='500' fill='%23dfeae4'/%3E%3Crect y='300' width='800' height='200' fill='%232c6e6b'/%3E%3Cpath d='M0 300 Q200 250 400 300 T800 290 V320 H0Z' fill='%23163a3c' opacity='.6'/%3E%3Ccircle cx='660' cy='110' r='58' fill='%23e7743f'/%3E%3Cg stroke='%23fbf8f2' stroke-width='3' opacity='.7' fill='none'%3E%3Cpath d='M40 380 q60 -18 120 0 t120 0'/%3E%3Cpath d='M40 420 q60 -18 120 0 t120 0'/%3E%3C/g%3E%3Cg fill='%23163a3c'%3E%3Crect x='520' y='330' width='18' height='90' rx='5'/%3E%3Crect x='552' y='300' width='18' height='120' rx='5'/%3E%3Crect x='584' y='352' width='18' height='68' rx='5'/%3E%3C/g%3E%3Ctext x='60' y='120' font-family='sans-serif' font-size='30' font-weight='bold' fill='%23163a3c'%3E河岸的春天%3C/text%3E%3C/svg%3E" alt="春潮焦点内容《河岸的春天》城市河道纪录短片封面" width="800" height="500">
+          <div class="cap">
+            <span class="badge">焦点首映</span>
+            <h3>《河岸的春天》：一条内河的四季与三个人</h3>
+            <p>跟随护河员老苏、晨跑者小林与写生的美院学生，春潮用 26 分钟记录一条城市内河如何重新成为生活的一部分。整片以 4K 高清拍摄，同期声保留了大量鸟鸣与水声。</p>
+            <div class="meta" style="margin-top:.6rem">
+              <span>春潮纪录组</span><span>播放 <b>1268</b></span><span>点赞 <b>342</b></span><span>收藏 <b>188</b></span>
+            </div>
+          </div>
+        </article>
+        <div class="focus-list">
+          <article class="focus-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect width='200' height='150' fill='%23f2e2cc'/%3E%3Ccircle cx='150' cy='40' r='26' fill='%23e7743f' opacity='.85'/%3E%3Cpath d='M0 110 Q50 70 100 100 T200 90 V150 H0Z' fill='%232c6e6b'/%3E%3C/svg%3E" alt="《早餐摊的第七年》清晨街边早餐摊纪实封面" width="200" height="150">
+            <div><h3>早餐摊的第七年</h3><p>凌晨四点的和面声与老主顾的问候，一碗豆浆里的人情。</p><span class="tag">市井记录</span></div>
+          </article>
+          <article class="focus-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect width='200' height='150' fill='%23163a3c'/%3E%3Ccircle cx='60' cy='55' r='30' fill='%23f2b45a'/%3E%3Cg stroke='%23fbf8f2' stroke-width='2' opacity='.5' fill='none'%3E%3Cpath d='M110 40 h70 M110 62 h55 M110 84 h70'/%3E%3C/g%3E%3C/svg%3E" alt="《夜班电台》深夜主播声音纪录短片封面" width="200" height="150">
+            <div><h3>夜班电台</h3><p>凌晨两点的声音陪伴，一位主播与 3000 位陌生听众。</p><span class="tag">人物访谈</span></div>
+          </article>
+          <article class="focus-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect width='200' height='150' fill='%23dbe8e2'/%3E%3Cg stroke='%232c6e6b' stroke-width='4' fill='none'%3E%3Cpath d='M20 120 Q60 60 110 100 T190 80'/%3E%3C/g%3E%3Cg fill='%23e7743f'%3E%3Ccircle cx='60' cy='42' r='12'/%3E%3Ccircle cx='130' cy='30' r='8'/%3E%3C/g%3E%3C/svg%3E" alt="《山径徒步攻略》城市近郊步道航拍封面" width="200" height="150">
+            <div><h3>山径徒步攻略</h3><p>三条适合新手的近郊步道，含装备清单与拍摄机位建议。</p><span class="tag">实用攻略</span></div>
+          </article>
+          <article class="focus-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect width='200' height='150' fill='%23f7dccb'/%3E%3Crect x='30' y='50' width='60' height='80' rx='8' fill='%23e7743f'/%3E%3Ccircle cx='140' cy='70' r='34' fill='%23f2b45a'/%3E%3C/svg%3E" alt="《老木匠的手作课》传统木工手艺纪录短片封面" width="200" height="150">
+            <div><h3>老木匠的手作课</h3><p>一把榫卯凳的 12 道工序，手艺与时间的慢速对话。</p><span class="tag">手作DIY</span></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="video-rows" id="videoRows">
+        <article class="vrow" data-key="春潮 城市 一分钟 短片 投稿">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23cfe0da'/%3E%3Crect y='170' width='480' height='100' fill='%232c6e6b'/%3E%3Cg fill='%23163a3c'%3E%3Crect x='70' y='90' width='46' height='110'/%3E%3Crect x='130' y='60' width='46' height='140'/%3E%3Crect x='190' y='110' width='46' height='90'/%3E%3C/g%3E%3Ccircle cx='390' cy='70' r='36' fill='%23f2b45a'/%3E%3C/svg%3E" alt="《城市一分钟：清晨的菜市场》系列短片封面" width="480" height="270"><div class="play-ic">▶</div></div>
+          <div>
+            <h3>城市一分钟：清晨的菜市场</h3>
+            <p class="desc">用一分钟讲完一座菜市场的清晨。春潮社区投稿精选，一镜到底拍摄，收录摊主的吆喝与第一笼热气。</p>
+            <div class="tags"><span class="tag">日常记录</span><span class="tag">城市探索</span><span class="tag">社区投稿</span></div>
+            <div class="meta"><span>作者：<b>阿页</b></span><span>播放 <b>986</b></span><span>点赞 <b>214</b></span><span>收藏 <b>97</b></span></div>
+            <div class="actions">
+              <button class="act" data-like type="button">👍 点赞</button>
+              <button class="act" data-fav type="button">♡ 收藏</button>
+              <button class="act" data-copy type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vrow" data-key="春潮 创作者 幕后 剪辑 分享">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23163a3c'/%3E%3Cg stroke='%232c6e6b' stroke-width='3' fill='none' opacity='.7'%3E%3Cpath d='M30 60 h420 M30 100 h360 M30 140 h420 M30 180 h300'/%3E%3C/g%3E%3Crect x='300' y='150' width='130' height='80' rx='8' fill='%23e7743f'/%3E%3C/svg%3E" alt="《我的剪辑桌面》创作者幕后工作流分享封面" width="480" height="270"><div class="play-ic">▶</div></div>
+          <div>
+            <h3>我的剪辑桌面：从素材到成片的 6 个习惯</h3>
+            <p class="desc">春潮合作创作者浅野分享自己的素材命名、粗剪节奏与调色流程，附可直接下载的工程模板说明。</p>
+            <div class="tags"><span class="tag">创作幕后</span><span class="tag">教程干货</span></div>
+            <div class="meta"><span>作者：<b>浅野</b></span><span>播放 <b>1542</b></span><span>点赞 <b>431</b></span><span>收藏 <b>366</b></span></div>
+            <div class="actions">
+              <button class="act" data-like type="button">👍 点赞</button>
+              <button class="act" data-fav type="button">♡ 收藏</button>
+              <button class="act" data-copy type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vrow" data-key="春潮 河岸 纪录 四季">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23e9f1ec'/%3E%3Cpath d='M0 180 Q120 130 240 175 T480 165 V270 H0Z' fill='%232c6e6b'/%3E%3Cpath d='M0 220 Q140 180 280 215 T480 205 V270 H0Z' fill='%23163a3c'/%3E%3Cg stroke='%23e7743f' stroke-width='4' fill='none'%3E%3Cpath d='M60 80 q40 -30 80 0'/%3E%3Cpath d='M180 60 q40 -30 80 0'/%3E%3C/g%3E%3C/svg%3E" alt="《河岸四季》自然观察纪录短片封面" width="480" height="270"><div class="play-ic">▶</div></div>
+          <div>
+            <h3>河岸四季：用一年时间拍同一条河</h3>
+            <p class="desc">固定机位、十二次往返、四个季节。春潮纪录组用最朴素的拍法呈现水位与草木的变化，也呈现观看者的耐心。</p>
+            <div class="tags"><span class="tag">治愈影像</span><span class="tag">自然观察</span><span class="tag">高清纪录</span></div>
+            <div class="meta"><span>作者：<b>春潮纪录组</b></span><span>播放 <b>2310</b></span><span>点赞 <b>688</b></span><span>收藏 <b>512</b></span></div>
+            <div class="actions">
+              <button class="act" data-like type="button">👍 点赞</button>
+              <button class="act" data-fav type="button">♡ 收藏</button>
+              <button class="act" data-copy type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vrow" data-key="春潮 城市 夜跑 健康">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%2312292a'/%3E%3Cg stroke='%23f2b45a' stroke-width='5' fill='none'%3E%3Cpath d='M20 210 q80 -60 160 -20 t160 -40 t120 30'/%3E%3C/g%3E%3Cg fill='%23e7743f'%3E%3Ccircle cx='120' cy='90' r='9'/%3E%3Ccircle cx='240' cy='60' r='6'/%3E%3Ccircle cx='360' cy='100' r='8'/%3E%3C/g%3E%3C/svg%3E" alt="《夜跑地图》城市夜间跑步路线分享封面" width="480" height="270"><div class="play-ic">▶</div></div>
+          <div>
+            <h3>夜跑地图：五条有灯的城市路线</h3>
+            <p class="desc">从江边到旧城区，春潮联合本地跑团实测五条夜间路线，标注补给点、拍摄点与安全提示，附下载路线清单。</p>
+            <div class="tags"><span class="tag">健康运动</span><span class="tag">城市探索</span><span class="tag">实用攻略</span></div>
+            <div class="meta"><span>作者：<b>林一岸</b></span><span>播放 <b>741</b></span><span>点赞 <b>165</b></span><span>收藏 <b>203</b></span></div>
+            <div class="actions">
+              <button class="act" data-like type="button">👍 点赞</button>
+              <button class="act" data-fav type="button">♡ 收藏</button>
+              <button class="act" data-copy type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vrow" data-key="春潮 美食 厨房 家庭">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23f7e2cc'/%3E%3Crect x='0' y='190' width='480' height='80' fill='%23e7743f' opacity='.8'/%3E%3Ccircle cx='240' cy='120' r='56' fill='%23fbf8f2'/%3E%3Ccircle cx='240' cy='120' r='38' fill='%23f2b45a'/%3E%3Cg stroke='%232c6e6b' stroke-width='4' fill='none'%3E%3Cpath d='M160 80 q20 -40 40 0'/%3E%3Cpath d='M280 80 q20 -40 40 0'/%3E%3C/g%3E%3C/svg%3E" alt="《一锅热汤的冬夜》家庭厨房美食纪录封面" width="480" height="270"><div class="play-ic">▶</div></div>
+          <div>
+            <h3>一锅热汤的冬夜</h3>
+            <p class="desc">下班后的一小时厨房时间，两代人的炖汤方法有些不同。春潮美食单元记录普通家庭最真实的冬日晚餐。</p>
+            <div class="tags"><span class="tag">美食烹饪</span><span class="tag">家庭记录</span></div>
+            <div class="meta"><span>作者：<b>小满厨房</b></span><span>播放 <b>1120</b></span><span>点赞 <b>298</b></span><span>收藏 <b>176</b></span></div>
+            <div class="actions">
+              <button class="act" data-like type="button">👍 点赞</button>
+              <button class="act" data-fav type="button">♡ 收藏</button>
+              <button class="act" data-copy type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题 -->
+  <section id="topics" style="background:var(--sand)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="txt">
+          <div class="eyebrow">Series &amp; Projects</div>
+          <h2 class="h2-sec">春潮专题企划：把镜头对准正在发生的日常</h2>
+          <p class="sec-lead">专题由春潮编辑部发起，开放给社区创作者共创。每一季都围绕真实生活展开，欢迎报名参与。</p>
+        </div>
+        <button class="btn btn-ghost" type="button" data-open="join">报名参与</button>
+      </div>
+      <div class="topic-main">
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 405'%3E%3Crect width='720' height='405' fill='%23e6efe9'/%3E%3Cpath d='M0 280 Q180 220 360 275 T720 260 V405 H0Z' fill='%232c6e6b'/%3E%3Cg fill='%23163a3c'%3E%3Crect x='90' y='150' width='34' height='130'/%3E%3Crect x='144' y='110' width='34' height='170'/%3E%3Crect x='198' y='185' width='34' height='95'/%3E%3C/g%3E%3Ccircle cx='560' cy='95' r='52' fill='%23e7743f'/%3E%3Ctext x='60' y='70' font-family='sans-serif' font-size='26' font-weight='bold' fill='%23163a3c'%3E城市一分钟 · 第二季%3C/text%3E%3C/svg%3E" alt="春潮「城市一分钟」第二季专题主视觉" width="720" height="405">
+          <div class="body">
+            <span class="status"><i></i>更新中 · 已上线 18 支短片</span>
+            <h3>城市一分钟 · 第二季</h3>
+            <p>一分钟，讲完一个具体的城市瞬间。春潮提供统一的剪辑模板与拍摄建议，社区创作者自由报名，每月评选一次年度入围作品。</p>
+            <ul class="topic-mini" style="margin-top:.9rem">
+              <li>《巷口理发店》——一位师傅与三十年的老顾客</li>
+              <li>《地铁末班车》——通勤者的一分钟独白</li>
+              <li>《暴雨前的菜摊》——摊主收摊的最后六十秒</li>
+            </ul>
+          </div>
+        </article>
+        <div class="topic-side">
+          <div class="topic-mini">
+            <h3>河岸计划 · 长期影像档案</h3>
+            <ul>
+              <li>《水位线》——同一条河的一百次取样</li>
+              <li>《桥下的合唱团》——业余合唱团的排练日</li>
+              <li>《钓者笔记》——三位钓友的四季约定</li>
+            </ul>
+            <span class="status" style="margin-top:.55rem"><i></i>持续运营 · 每月更新</span>
+          </div>
+          <div class="topic-mini">
+            <h3>创作者成长营 · 第四期</h3>
+            <ul>
+              <li>课程：手机拍摄的画面稳定性三讲</li>
+              <li>实操：48 小时命题创作挑战</li>
+              <li>评审：春潮编辑部与签约创作者联合点评</li>
+            </ul>
+            <span class="status" style="margin-top:.55rem"><i></i>报名截止 12 月 20 日</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析（品牌深度解析） -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="txt">
+          <div class="eyebrow">Brand Story</div>
+          <h2 class="h2-sec">读懂春潮：一个视频品牌如何与城市一起成长</h2>
+          <p class="sec-lead">从一间小小的剪辑工作室，到持续运营的原创影像社区，春潮始终把“真实”当作最重要的标准。</p>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1.15fr 1fr;gap:2rem;align-items:start" class="story-grid">
+        <div>
+          <h3 style="margin-bottom:.6rem;color:var(--deep)">起点：一台旧相机与一条河</h3>
+          <p style="color:#3a4f51;font-size:.92rem;margin-bottom:1rem">2016 年春天，春潮的三位创始人在城郊河道边拍下第一支短片。没有剧组、没有预算，只有一台旧相机和一条每天都会路过的河。那支片子后来被放到社区里，收到了第一条留言：原来我每天经过的地方这么好看。这句话成了春潮最初的品牌信念——把熟悉的生活拍出被看见的价值。</p>
+          <h3 style="margin-bottom:.6rem;color:var(--deep)">方法：专业标准与社区共创并行</h3>
+          <p style="color:#3a4f51;font-size:.92rem;margin-bottom:1rem">作为一家持续运营的视频企业，春潮建立了从选题、脚本、拍摄到后期的完整内容流程，同时把经验沉淀成公开的创作指南。我们相信，专业不是门槛，而是可以被分享的能力。官网上的每一支精品内容，都标注了拍摄设备、剪辑思路与创作者信息，方便同行交流与学习。这种开放态度，让春潮在垂直领域积累了稳定口碑。</p>
+          <h3 style="margin-bottom:.6rem;color:var(--deep)">生态：创作者、观众与品牌的三方连接</h3>
+          <p style="color:#3a4f51;font-size:.92rem;margin-bottom:1rem">春潮的内容生态由三部分组成：稳定的原创栏目提供品质基线；社区投稿带来多元视角；品牌合作与线下放映让内容走进真实场景。我们不做流量竞赛，而是用月度评审、作品档案与创作者档案，记录每一个认真创作的人。目前已有 3,200 余支原创短片进入春潮内容库，覆盖 42 个城市的放映网络。</p>
+          <h3 style="margin-bottom:.6rem;color:var(--deep)">未来：温暖、包容、可持续的影像社区</h3>
+          <p style="color:#3a4f51;font-size:.92rem">接下来的一年，春潮会把重点放在两件事上：一是继续完善创作者支持计划，为新人提供设备借用与剪辑辅导；二是扩大线下放映的覆盖城市，让更多观众在真实空间里一起看电影、聊生活。我们相信，一家值得信赖的视频品牌，最终要回到人身上——回到那些愿意记录、也愿意被看见的普通人。</p>
+        </div>
+        <div>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 420'%3E%3Crect width='560' height='420' fill='%23f4efe6'/%3E%3Crect x='60' y='220' width='440' height='140' rx='10' fill='%232c6e6b'/%3E%3Crect x='120' y='110' width='120' height='110' rx='8' fill='%23163a3c'/%3E%3Ccircle cx='180' cy='165' r='34' fill='%23f2b45a'/%3E%3Crect x='300' y='140' width='160' height='90' rx='8' fill='%23e7743f' opacity='.85'/%3E%3Cpath d='M60 380 h440' stroke='%23163a3c' stroke-width='3'/%3E%3Ctext x='60' y='70' font-family='sans-serif' font-size='24' font-weight='bold' fill='%23163a3c'%3E春潮 · 影像档案%3C/text%3E%3C/svg%3E" alt="春潮品牌影像档案室概念插画" width="560" height="420" style="border-radius:18px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)">
+          <div class="data-strip">
+            <div class="data-box"><b>2016</b><span>品牌创立年份</span></div>
+            <div class="data-box"><b>26 人</b><span>全职内容团队</span></div>
+            <div class="data-box"><b>42 城</b><span>线下放映覆盖</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 作者矩阵 -->
+  <section id="authors" style="background:linear-gradient(180deg,var(--paper),#eef3ee)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="txt">
+          <div class="eyebrow">Creators</div>
+          <h2 class="h2-sec">春潮创作者矩阵：六位长期同行的记录者</h2>
+          <p class="sec-lead">他们是春潮社区的中坚力量，也是平台内容生态最真实的样子。点击卡片可查看创作者简介。</p>
+        </div>
+      </div>
+      <div class="author-grid" id="authorGrid">
+        <article class="author-card" data-author="阿页" data-bio="城市观察者，擅长用一分钟的长度讲完一个具体场景。拍摄习惯是提前一天踩点，随身只带一台相机。"><div class="avatar" style="background:#2c6e6b">页</div><div><h3>阿页</h3><div class="field">城市探索 / 日常记录</div><p>擅长在日常场景里找到叙事的钩子，作品节奏干净，喜欢保留环境原声。过去两年持续更新「城市一分钟」系列，是春潮社区投稿活跃的创作者之一。</p><div class="nums">作品 <b>84</b> · 粉丝 <b>6.2 万</b></div></div></article>
+        <article class="author-card" data-author="浅野" data-bio="后期剪辑师出身，现为自由导演。习惯把复杂流程拆成可复用的步骤，乐于公开自己的工程文件。"><div class="avatar" style="background:#e7743f">浅</div><div><h3>浅野</h3><div class="field">创作幕后 / 教程干货</div><p>剪辑师转型导演，擅长把技术流程讲得清楚易懂。春潮创作指南多期作者，主张先把故事讲顺，再谈画面风格。作品以工作流分享和幕后记录为主。</p><div class="nums">作品 <b>61</b> · 粉丝 <b>9.7 万</b></div></div></article>
+        <article class="author-card" data-author="林一岸" data-bio="夜跑与户外爱好者，跑过十余座城市的江边路线。拍摄偏好手持与自然光，重视安全提示的准确性。"><div class="avatar" style="background:#163a3c">林</div><div><h3>林一岸</h3><div class="field">健康运动 / 户外活动</div><p>跑团组织者，同时是春潮户外单元的常驻作者。内容以实测路线、装备清单与拍摄机位建议为主，强调真实体验与安全第一，深受新入门的运动爱好者欢迎。</p><div class="nums">作品 <b>47</b> · 粉丝 <b>4.1 万</b></div></div></article>
+        <article class="author-card" data-author="小满厨房" data-bio="家庭美食记录者，拍摄对象多为自家厨房与家人的一日三餐。坚持不使用摆拍道具，尊重真实的味道。"><div class="avatar" style="background:#f2b45a">小</div><div><h3>小满厨房</h3><div class="field">美食烹饪 / 家庭记录</div><p>把厨房当作片场，把家人当作主角。她的作品很少复杂运镜，却常常让人想起自己家的餐桌。春潮美食单元合作创作者，擅长用声音带出食物与季节的关系。</p><div class="nums">作品 <b>73</b> · 粉丝 <b>7.8 万</b></div></div></article>
+        <article class="author-card" data-author="春潮纪录组" data-bio="春潮编辑部下属纪录小组，专注长周期影像档案，强调固定机位与自然时间的力量。"><div class="avatar" style="background:#215251">潮</div><div><h3>春潮纪录组</h3><div class="field">深度纪录 / 品牌故事</div><p>由春潮编辑部组成的纪录小组，负责「河岸计划」等长期项目。偏爱固定机位与自然光，用一年甚至更久的时间记录同一条河、同一群人，作品多次进入线下放映单元。</p><div class="nums">作品 <b>38</b> · 粉丝 <b>12.4 万</b></div></div></article>
+        <article class="author-card" data-author="南枝" data-bio="独立音乐现场记录者，常在城市小型演出空间拍摄。相信现场的声音比任何后期都更有力量。"><div class="avatar" style="background:#8b5e3c">南</div><div><h3>南枝</h3><div class="field">音乐现场 / 兴趣同好</div><p>长期拍摄城市小型演出与排练现场，作品带有明显的现场感与颗粒感。她是春潮社区里最早一批坚持原创正版收录的创作者，也常参与线下放映后的观众交流。</p><div class="nums">作品 <b>55</b> · 粉丝 <b>5.6 万</b></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价 -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="txt">
+          <div class="eyebrow">Community Voice</div>
+          <h2 class="h2-sec">春潮口碑：来自社区的真实评价</h2>
+          <p class="sec-lead">这些留言来自观众与创作者，语气不同、关注点不同，但都在谈论同一件事——被认真记录的感觉。</p>
+        </div>
+      </div>
+      <div class="review-grid">
+        <div class="review"><p>看了《河岸的春天》第三集，才发现我家楼下那条河原来有这么多故事。片尾字幕把拍摄设备都写出来了，这种坦诚很难得。</p><div class="who"><span class="dot" style="background:#2c6e6b">陈</span>陈先生 · 观众</div></div>
+        <div class="review"><p>第一次投稿就被编辑部回复了，还给了具体到第 40 秒的修改建议。不是模板话，是真的看完了。</p><div class="who"><span class="dot" style="background:#e7743f">Y</span>Yuki · 社区创作者</div></div>
+        <div class="review"><p>春潮的专题页面做得很克制，没有满屏的自动播放，适合晚上安静地看。希望线下放映能来我们这。</p><div class="who"><span class="dot" style="background:#f2b45a">林</span>林小舟 · 观众</div></div>
+        <div class="review"><p>作为业内人，比较认可他们对原创正版的坚持，素材授权记录做得比较规范，合作起来省心。</p><div class="who"><span class="dot" style="background:#215251">周</span>周制作人 · 品牌合作方</div></div>
+        <div class="review"><p>剪辑教程那期我反复看了三遍，跟着做了一遍素材整理，效率确实提升了。希望多出这种干货。</p><div class="who"><span class="dot" style="background:#8b5e3c">阿</span>阿哲 · 学生创作者</div></div>
+        <div class="review"><p>放映现场的交流环节比片子本身更打动我，大家坐在小板凳上聊自己家附近的那条河，很温暖。</p><div class="who"><span class="dot" style="background:#2c6e6b">吴</span>吴女士 · 线下观众</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + 合作 + FAQ -->
+  <section id="faq" style="background:var(--sand)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="txt">
+          <div class="eyebrow">Updates &amp; Help</div>
+          <h2 class="h2-sec">企业动态与春潮帮助中心</h2>
+          <p class="sec-lead">官方发布的内容更新、合作信息与常见问题都在这里，方便创作者与企业合作方快速了解。</p>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start" class="faq-grid">
+        <div>
+          <h3 style="margin-bottom:.8rem;color:var(--deep)">企业动态</h3>
+          <div class="logs">
+            <div class="log"><time>2026-11-26</time><div><h3>「城市一分钟」第二季上线</h3><p>首批 18 支短片已在春潮官网发布，同步开放第三批报名。</p></div></div>
+            <div class="log"><time>2026-11-14</time><div><h3>创作者成长营第四期开课</h3><p>课程与实操安排公布，面向社区创作者免费开放。</p></div></div>
+            <div class="log"><time>2026-10-30</time><div><h3>线下放映新增三座城市</h3><p>春潮放映网络扩展至 42 城，本月安排 6 场交流活动。</p></div></div>
+            <div class="log"><time>2026-10-08</time><div><h3>内容库完成高清重制</h3><p>早期 120 支短片完成画质修复，支持全新播放体验。</p></div></div>
+          </div>
+          <h3 style="margin:1.4rem 0 .8rem;color:var(--deep)">合作与支持</h3>
+          <p style="font-size:.86rem;color:var(--muted)">春潮与设备品牌、在地书店、独立放映空间保持长期合作，共同推动原创影像的公共传播。合作咨询请通过投稿入口提交。合作单位：远山器材、光合书店、拾光放映空间、江畔跑团。</p>
+        </div>
+        <div>
+          <h3 style="margin-bottom:.8rem;color:var(--deep)">常见问题</h3>
+          <div class="faq">
+            <details><summary>如何向春潮投稿作品？</summary><p>点击页面任意「投稿」按钮填写表单，附作品链接与简介。编辑部每周统一审阅，结果会通过所留联系方式回复。</p></details>
+            <details><summary>春潮接受什么类型的视频？</summary><p>以城市生活、人物纪录、兴趣同好、实用攻略为主，时长建议 1 至 30 分钟，要求原创正版，画面与声音清晰。</p></details>
+            <details><summary>投稿后有稿酬吗？</summary><p>入选官网精品内容与专题的作品会有稿酬与分成，具体标准在入选通知中说明，社区展示与专题共创均为自愿参与。</p></details>
+            <details><summary>线下放映如何报名？</summary><p>关注企业动态发布的放映排期，在投稿入口选择「活动报名」，填写城市与场次即可，名额有限先到先得。</p></details>
+            <details><summary>可以使用春潮的拍摄模板吗？</summary><p>可以。春潮每月在创作指南中公开部分模板与清单，供社区创作者下载使用，注明来源即可。</p></details>
+            <details><summary>品牌方如何与春潮合作？</summary><p>可通过投稿入口提交合作意向，注明品牌、合作方向与预算区间，企业合作组会在三个工作日内联系。</p></details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>你的镜头里，也许正藏着下一支春潮精品内容</h2>
+          <p>不论是城市的一分钟、厨房的一顿饭，还是河岸的一整个春天，春潮都愿意为你保留位置。上传作品、参与挑战、报名线下活动，与两百万社区用户一起记录真实。</p>
+        </div>
+        <div class="btnrow">
+          <button class="btn btn-primary" type="button" data-open="submit">上传作品</button>
+          <button class="btn btn-ghost" type="button" data-open="join" style="border-color:#f2b45a;color:#f2b45a">报名创作营</button>
+          <button class="btn btn-dark" type="button" data-copy>分享这个页面</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="fbrand">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2c6e6b"/><path d="M10 44c8-10 14-4 22-12s14-2 22-10" stroke="#e7743f" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="44" cy="20" r="5" fill="#f2b45a"/></svg>
+          春潮 CHUNCHAO
+        </div>
+        <p class="small">春潮官方网站 · 原创影像与城市生活记录平台。持续运营，坚持正版高清，与创作者一起构建值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul><li><a href="#videos">精品内容</a></li><li><a href="#topics">专题企划</a></li><li><a href="#authors">创作者</a></li><li><a href="#reviews">社区口碑</a></li></ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul><li><a href="#story">品牌故事</a></li><li><a href="#faq">企业动态</a></li><li><a href="#faq">帮助中心</a></li><li><a href="#top">回到顶部</a></li></ul>
+      </div>
+      <div>
+        <h3>联络</h3>
+        <ul><li>投稿与合作：hi@chunchao.example</li><li>放映活动：event@chunchao.example</li><li>工作时间：周一至周五 10:00–19:00</li></ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 春潮影像 版权所有 · 春潮官方网站 | 持续运营中</span>
+      <span>内容均为原创正版 · 未经授权请勿转载</span>
+      <span>备案号：春ICP备2026000000号</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="modalTitle">投稿作品</h3>
+    <p id="modalDesc"></p>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  function showToast(msg){toast.textContent=msg;toast.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(function(){toast.classList.remove('show');},2000);}
+
+  /* 移动端导航 */
+  var burger=document.getElementById('burger'),navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* 搜索反馈 */
+  var sf=document.getElementById('searchFeedback');
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=document.getElementById('searchInput').value.trim();
+    if(!q){sf.textContent='请输入关键词，例如：河岸、剪辑、夜跑';return;}
+    var rows=[].slice.call(document.querySelectorAll('.vrow'));
+    var hit=rows.filter(function(r){return (r.getAttribute('data-key')+' '+r.textContent).indexOf(q)>-1;});
+    rows.forEach(function(r){r.style.display='';});
+    if(hit.length){
+      sf.textContent='已为你匹配到 '+hit.length+' 条春潮内容，已置顶显示。';
+      rows.forEach(function(r){if(hit.indexOf(r)>-1){r.style.display='grid';}});
+    }else{
+      sf.textContent='暂未找到「'+q+'」，可试试「城市」「纪录」「教程」等关键词。';
+    }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('[data-like]');
+    if(like){
+      var on=like.classList.toggle('on');
+      like.textContent=on?'👍 已赞':'👍 点赞';
+      showToast(on?'感谢点赞，已记录你的喜欢':'已取消点赞');
+      return;
+    }
+    var fav=e.target.closest('[data-fav]');
+    if(fav){
+      var f=fav.classList.toggle('on');
+      fav.textContent=f?'♥ 已收藏':'♡ 收藏';
+      showToast(f?'已加入春潮收藏夹':'已取消收藏');
+      return;
+    }
+    var cp=e.target.closest('[data-copy]');
+    if(cp){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可以分享给朋友了');}).catch(function(){showToast('复制失败，请手动复制地址');});
+      }else{showToast('已为你准备好分享链接');}
+      return;
+    }
+  });
+
+  /* 作者弹窗 */
+  var modal=document.getElementById('modal'),mTitle=document.getElementById('modalTitle'),mDesc=document.getElementById('modalDesc'),mBody=document.getElementById('modalBody');
+  function openModal(title,desc,bodyHTML){mTitle.textContent=title;mDesc.textContent=desc;mBody.innerHTML=bodyHTML||'';modal.classList.add('open');document.body.style.overflow='hidden';}
+  function closeModal(){modal.classList.remove('open');document.body.style.overflow='';}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('.author-card');
+    if(a){
+      var name=a.getAttribute('data-author'),bio=a.getAttribute('data-bio');
+      openModal(name+' · 创作者简介',bio,'<p style="font-size:.82rem;color:var(--muted)">春潮社区长期同行创作者，作品持续更新中。你可以在「精品内容」中检索其作品，或使用搜索框查看相关视频。</p>');
+      return;
+    }
+    var openBtn=e.target.closest('[data-open]');
+    if(openBtn){
+      var kind=openBtn.getAttribute('data-open');
+      if(kind==='submit'){
+        openModal('投稿 / 上传作品','填写作品基本信息，春潮编辑部会在每周评审中统一查看。','<input placeholder="作品标题" aria-label="作品标题"><input placeholder="作品链接或网盘地址" aria-label="作品链接"><textarea placeholder="一句话介绍你的作品（200 字内）" aria-label="作品介绍"></textarea><button class="btn btn-primary" type="button" data-submit-demo>提交投稿</button>');
+      }else{
+        openModal('报名参与春潮企划','留下联系方式，活动组将发送具体场次与参与指引。','<input placeholder="你的昵称" aria-label="昵称"><input placeholder="参与城市" aria-label="参与城市"><textarea placeholder="想参加哪个企划 / 放映场次" aria-label="报名说明"></textarea><button class="btn btn-primary" type="button" data-submit-demo>提交报名</button>');
+      }
+      return;
+    }
+    if(e.target.closest('[data-submit-demo]')){
+      closeModal();showToast('提交成功，春潮团队会尽快与你联系');
+      return;
+    }
+    if(e.target.closest('[data-close]')||e.target===modal){closeModal();}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+                                                                  </html>
